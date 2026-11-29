@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29T21:37:01Z",
+  "updatedAt": "2026-11-29T21:50:15Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
       "versionName": "1.9.0",
       "versionCode": 30,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates/main/apks/BimmerDash-v1.9.0.apk",
-      "sha256": "61e4e86a176faeac287a6d50cff8d45fe1f603306162c4e138314ee1e2905bb1",
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.0.apk",
+      "sha256": "79dd7c116e34e76b4a10974ae3c5d35f111eb4e87c649a850ad6982bed75d43b",
       "sizeBytes": 164554,
       "notes": "OTA updater, OBD status broadcast & Bluetooth stability improvements."
     },
@@ -15,8 +15,8 @@
       "packageName": "com.bimmeros.launcher",
       "versionName": "0.2.0",
       "versionCode": 12,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates/main/apks/BimmerOS-v0.2.0.apk",
-      "sha256": "6cf4c59f1847cb6bad324c2159c9b9ada342cc3824f7e9b8674697032481d084",
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.2.0.apk",
+      "sha256": "b1bc8d9f028a9ada2d1748b762d7bb23107cc599c3abca966f49fb5800bc72ff",
       "sizeBytes": 131620,
       "notes": "Dual CAN/OBD traffic-light indicator & unified OTA updater for Bimmer-OS and BimmerDash."
     }

@@ -2,7 +2,7 @@
 
 **Modern Pure Matte-Black BMW G-Series Inspired Android Home Launcher (`CATEGORY_HOME`) for `1280×480` Snapdragon / MTK KSW Head Units**
 
-[**⬇ Download Latest `BimmerOS-v0.2.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates/main/apks/BimmerOS-v0.2.0.apk)
+[**⬇ Download Latest `BimmerOS-v0.2.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.2.0.apk)
 
 Engineered for zero night glare, instant touch & iDrive rotary control, universal app customization, 32-bit USB Audio DAC management, dual **`● CAN · ● OBD` traffic-light telemetry diagnostics**, and deep BMW CANBUS / BimmerDash integration.
 

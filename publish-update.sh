@@ -50,7 +50,7 @@ OS_SHA="$(sha256sum "$REPO_DIR/apks/$OS_FILE" | awk '{print $1}')"
 OS_SIZE="$(stat -c%s "$REPO_DIR/apks/$OS_FILE")"
 NOW_UTC="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
-BASE_URL="https://raw.githubusercontent.com/Bownesy/bimmer-updates/main/apks"
+BASE_URL="https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks"
 
 python3 - "$REPO_DIR/manifest.json" \
   "$NOW_UTC" \
