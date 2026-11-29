@@ -3,6 +3,7 @@
 Welcome to the official public release repository and **Over-The-Air (OTA) Update Channel** for **BimmerDash** and **Bimmer-OS** — custom-engineered software for `1280×480` Snapdragon / MTK KSW BMW Android head units (`CCC · CIC · NBT · EVO`).
 
 ---
+The main program is BimmerDash, BimmerOS will work without it but a vast amount of features won't.
 
 ## Quick Downloads (Latest Release-Signed APKs)
 
