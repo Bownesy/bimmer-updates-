@@ -18,7 +18,11 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-mkdir -p "$REPO_DIR/apks"
+mkdir -p "$REPO_DIR/apks" "$REPO_DIR/docs/screenshots"
+
+# Sync latest showcase screenshots from both projects
+cp -f "$DASH_DIR/docs/screenshots/"*.png "$REPO_DIR/docs/screenshots/" 2>/dev/null || true
+cp -f "$OS_DIR/docs/screenshots/"*.png "$REPO_DIR/docs/screenshots/" 2>/dev/null || true
 
 DASH_VER="$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' "$DASH_DIR/AndroidManifest.xml" | head -n 1)"
 DASH_CODE="$(sed -n 's/.*android:versionCode="\([^"]*\)".*/\1/p' "$DASH_DIR/AndroidManifest.xml" | head -n 1)"
@@ -86,7 +90,7 @@ PY
 
 if [ "$DO_PUSH" -eq 1 ]; then
   cd "$REPO_DIR"
-  git add README.md publish-update.sh manifest.json apks/
+  git add README.md publish-update.sh manifest.json apks/ docs/
   git commit -m "Release BimmerDash v${DASH_VER} & Bimmer-OS v${OS_VER}" || true
   git push -u origin main
 fi
