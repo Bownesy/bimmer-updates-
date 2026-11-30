@@ -6,7 +6,7 @@ DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
 NOTES_DASH="OTA updater, OBD status broadcast & Bluetooth stability improvements."
-NOTES_OS="Dual CAN/OBD traffic-light indicator & unified OTA updater for Bimmer-OS and BimmerDash."
+NOTES_OS="v0.3.0: Native offline FiiO JA11 5-Band Hardware USB HID PEQ Studio, live biquad curve, cabin presets & Save to Flash."
 DO_PUSH=0
 
 while [[ $# -gt 0 ]]; do

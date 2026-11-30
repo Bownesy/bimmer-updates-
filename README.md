@@ -10,7 +10,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 | Application | Latest Version | Direct APK Download | Dedicated Guide |
 | :--- | :---: | :---: | :---: |
 | **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.0`** | [**Download `BimmerDash-v1.9.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.0.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
-| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.2.0`** | [**Download `BimmerOS-v0.2.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.2.0.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
+| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.2.0`** | [**Download `BimmerOS-v0.3.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
 
 - **OTA Manifest Feed:** [`manifest.json`](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/manifest.json)
 - **In-App OTA Updates:** Once installed, future releases can be downloaded, SHA-256 verified, and installed in **one tap** directly inside either app:
@@ -109,7 +109,7 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 
 ### Bimmer-OS Installation & Compatibility Guide
 
-1. Download [**`BimmerOS-v0.2.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.2.0.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
+1. Download [**`BimmerOS-v0.3.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
 2. Open **Bimmer-OS → Setup (`⚙`)** and tap **`🏠 SET DEFAULT HOME`** to select **Bimmer-OS** as your default Android Home Launcher (bypasses KSW's hidden Android Settings menu in one tap).
 3. **Unrooted vs Rooted Head Units:**
    - **Unrooted Stock Head Units:** Full G-Series Home Launcher, iDrive rotary navigation, customizable widget/app tiles, live 25 Hz BMW CANBUS + BimmerDash OBD2 telemetry, ZLink Wireless Android Auto / USB / Phone BT Now Playing & media controls, USB DAC detection & live volume slider, OEM BMW iDrive switching, and OTA updates all work **with zero root**.
