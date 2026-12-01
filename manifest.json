@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-30T01:11:36Z",
+  "updatedAt": "2026-12-01T21:32:26Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "1.9.0",
-      "versionCode": 30,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.0.apk",
-      "sha256": "79dd7c116e34e76b4a10974ae3c5d35f111eb4e87c649a850ad6982bed75d43b",
+      "versionName": "1.9.1",
+      "versionCode": 31,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk",
+      "sha256": "cc4fe814b02224da5a7989577772243ac87dc3be97455de6cf130daf2bad6c7d",
       "sizeBytes": 164554,
-      "notes": "OTA updater, OBD status broadcast & Bluetooth stability improvements."
+      "notes": "v1.9.1: Pure stealth #000000 matte-black night cluster background + refreshed screenshots."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",

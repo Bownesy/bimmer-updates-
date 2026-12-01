@@ -9,7 +9,7 @@ Modern, pure matte-black **BMW G-Series inspired Android Home Launcher (`CATEGOR
 | ![Page 1 Cockpit Ice Blue](screenshots/bos_01_cockpit_blue.png) | ![Page 1 Cockpit BMW Amber](screenshots/bos_02_cockpit_amber.png) |
 | **Page 2 Customizable Tiles & Audio Card** | **Tile Picker (10 Editable Slots + Live Widgets)** |
 | ![Page 2 Customizable Tiles](screenshots/bos_03_page2_tiles.png) | ![Tile Picker Modal](screenshots/bos_04_tile_picker.png) |
-| **HiFi USB Audio DAC (Unclamped Master Volume)** | **PIN-Unlocked KSW Hardware Factory Settings** |
+| **HiFi USB Audio DAC (FiiO JA11 5-Band PEQ Studio)** | **PIN-Unlocked KSW Hardware Factory Settings** |
 | ![HiFi USB DAC](screenshots/bos_05_hifi_dac.png) | ![KSW Factory Settings](screenshots/bos_06_factory_settings.png) |
 
 ## Highlights (`v0.3.0`)

@@ -5,7 +5,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
-NOTES_DASH="OTA updater, OBD status broadcast & Bluetooth stability improvements."
+NOTES_DASH="v1.9.1: Pure stealth #000000 matte-black night cluster background + refreshed screenshots."
 NOTES_OS="v0.3.0: Native offline FiiO JA11 5-Band Hardware USB HID PEQ Studio, live biquad curve, cabin presets & Save to Flash."
 DO_PUSH=0
 

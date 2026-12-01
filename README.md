@@ -9,8 +9,8 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 | Application | Latest Version | Direct APK Download | Dedicated Guide |
 | :--- | :---: | :---: | :---: |
-| **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.0`** | [**Download `BimmerDash-v1.9.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.0.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
-| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.2.0`** | [**Download `BimmerOS-v0.3.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
+| **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.1`** | [**Download `BimmerDash-v1.9.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
+| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.0`** | [**Download `BimmerOS-v0.3.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
 
 - **OTA Manifest Feed:** [`manifest.json`](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/manifest.json)
 - **In-App OTA Updates:** Once installed, future releases can be downloaded, SHA-256 verified, and installed in **one tap** directly inside either app:
@@ -19,7 +19,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 ---
 
-# 1. BimmerDash (`v1.9.0`)
+# 1. BimmerDash (`v1.9.1`)
 
 **Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
 
@@ -64,7 +64,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 - **Supported (Classic Bluetooth SPP / Dual-Mode):** Any **Classic Bluetooth (`BT 2.0 / 3.0` SPP)** or **Dual-Mode (`BT 3.0 + BLE`)** OBD2 adapter — including **Vgate vLinker BM / MC+ (BT 3.0 / Dual-Mode)**, **Carista OBD2**, **Vgate iCar Pro BT 3.0 / 2S**, **OBDLink LX / MX+**, **Veepeak Mini Bluetooth (Android)**, and standard **ELM327 Bluetooth (`OBDII` / `V-LINK`)** dongles.
 - **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** and **Wi-Fi** OBD adapters. KSW head units route Bluetooth through `gocsdk` Classic RFCOMM SPP (`/dev/socket/goc_spp`), so BLE-only dongles cannot connect alongside Wireless CarPlay / Android Auto.
 - **Step-by-Step Installation:**
-  1. Download [**`BimmerDash-v1.9.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.0.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+  1. Download [**`BimmerDash-v1.9.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
   2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
      - Choose your **BMW Chassis** and **Engine / ECU Profile**.
      - Make sure your phone is **not** actively connected to the OBD dongle, then tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).
@@ -74,7 +74,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 ---
 
-# 2. Bimmer-OS (`v0.2.0`)
+# 2. Bimmer-OS (`v0.3.0`)
 
 **Pure Matte-Black BMW G-Series Inspired Android Home Launcher (`CATEGORY_HOME`) for `1280×480` KSW Head Units**
 
@@ -87,10 +87,13 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 | ![Page 1 Cockpit Ice Blue](docs/screenshots/bos_01_cockpit_blue.png) | ![Page 1 Cockpit BMW Amber](docs/screenshots/bos_02_cockpit_amber.png) |
 | **Page 2 Customizable Tiles & Audio Card** | **Tile Picker (10 Editable Slots + Live Widgets)** |
 | ![Page 2 Customizable Tiles](docs/screenshots/bos_03_page2_tiles.png) | ![Tile Picker Modal](docs/screenshots/bos_04_tile_picker.png) |
-| **HiFi USB Audio DAC (Unclamped Master Volume)** | **PIN-Unlocked KSW Hardware Factory Settings** |
+| **HiFi USB Audio DAC (FiiO JA11 5-Band PEQ Studio)** | **PIN-Unlocked KSW Hardware Factory Settings** |
 | ![HiFi USB DAC](docs/screenshots/bos_05_hifi_dac.png) | ![KSW Factory Settings](docs/screenshots/bos_06_factory_settings.png) |
 
-### Bimmer-OS Highlights (`v0.2.0`)
+### Bimmer-OS Highlights (`v0.3.0`)
+
+- **Native Offline FiiO JA11 5-Band Hardware USB HID PEQ Studio:**
+  - Built-in 100% offline USB HID controller (`VID 0x2972`, `PID 0x0101`/`0x0102`) for FiiO / JadeAudio JA11 DACs with live 5-band Parametric EQ (`Frequency`, `Gain`, `Q`, `PK/LSC/HSC`), SVG biquad curve, auto anti-clip preamp, 0–60 DAC volume, cabin presets (`BMW HiFi Punch`, `Deep Subbass`, `Harman Target`, `Vocal Clarity`), and permanent **Save to JA11 Flash**.
 
 - **Dual `● CAN · ● OBD` Traffic-Light Status Bar:**
   - Independent real-time status dots in the top header for **KSW CANBUS (`CAN`)** and **BimmerDash Bluetooth OBD (`OBD`)**:
