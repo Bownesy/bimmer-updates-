@@ -5,8 +5,8 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
-NOTES_DASH="v1.9.1: Pure stealth #000000 matte-black night cluster background + refreshed screenshots."
-NOTES_OS="v0.3.0: Native offline FiiO JA11 5-Band Hardware USB HID PEQ Studio, live biquad curve, cabin presets & Save to Flash."
+NOTES_DASH="v1.9.2: Added MHD / THOR Wi-Fi (K+DCAN & ENET HSFZ) and Wi-Fi ELM327 dongle support."
+NOTES_OS="v0.3.1: Fixed standard KSW harness AUX audio routing (SRC_ALL_APP 0x0D + ANDROID_MODE), Android volume slider & rootless EQ fallback."
 DO_PUSH=0
 
 while [[ $# -gt 0 ]]; do

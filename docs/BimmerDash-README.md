@@ -1,8 +1,8 @@
-# BimmerDash (`v1.9.1`) — Complete User & Technical Guide
+# BimmerDash (`v1.9.2`) — Complete User & Technical Guide
 
 **Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
 
-[**⬇ Download Latest `BimmerDash-v1.9.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk)
+[**⬇ Download Latest `BimmerDash-v1.9.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.2.apk)
 
 BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×480` widescreen) into a modern digital instrument cluster with live **25 Hz CANBUS** telemetry, **BMW D-CAN / OBD-II** gauges, **ZLink Wireless Android Auto coexistence**, and a draggable **Floating HUD Overlay** — **all in a single standalone APK with ZERO root required**.
 
@@ -50,7 +50,8 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 ## Supported OBD2 Adapters
 
 - **Supported (Classic Bluetooth SPP / Dual-Mode):** Any **Classic Bluetooth (`BT 2.0 / 3.0` SPP)** or **Dual-Mode (`BT 3.0 + BLE`)** OBD2 adapter — including **Vgate vLinker BM / MC+ (BT 3.0 / Dual-Mode)**, **Carista OBD2**, **Vgate iCar Pro BT 3.0 / 2S**, **OBDLink LX / MX+**, **Veepeak Mini Bluetooth (Android)**, and standard **ELM327 Bluetooth (`OBDII` / `V-LINK`)** dongles.
-- **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** and **Wi-Fi** OBD adapters. KSW head units route Bluetooth through `gocsdk` Classic RFCOMM SPP (`/dev/socket/goc_spp`), so BLE-only dongles cannot connect alongside Wireless CarPlay / Android Auto.
+- **Supported (MHD / THOR & Wi-Fi OBD2):** **MHD Universal Wi-Fi**, **MHD Orange (E-Series K+DCAN TCP `:23`)**, **MHD Black (ENET HSFZ `:6801`)**, **THOR Wi-Fi (`192.168.4.1:23`)**, and **Generic Wi-Fi ELM327 (`192.168.0.10:35000`)** — select **`MHD / THOR Wi-Fi`** or **`Wi-Fi ELM327`** under **`⚙ CAR` → `OBD TRANSPORT`** and tap **`PROBE`**.
+- **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** OBD adapters over `gocsdk`.
 - **100% Rootless & Works Even When Android Settings Is Hidden:**
   - **Zero Root Required:** Every feature in BimmerDash — 25 Hz CANBUS, `SCAN` discovery, simultaneous ZLink + D-CAN OBD2, 15-module `DIAG`, `SENSORS`, `SERVICE`, Floating HUD, Track ID, OTA updates, and `AT#P0 → AT#P1` Bluetooth soft-reset — works on **100% unrooted stock head units** *(on rooted units, Bluetooth self-healing also uses fast `gocsdk` worker respawn)*.
   - **Bypasses Hidden Settings & Phone Filters:** KSW's Phone menu hides non-phone devices and KSW's stock launcher hides the Android `Settings` icon — **`⚙ CAR` → `SCAN`** bonds directly via `gocsdk` (`AT#MX` + `AT#SD` + `/dev/socket/goc_spp`), while **`OVERLAY PERM`** and **`TRACK ID`** jump straight into Android's hidden permission toggle pages via explicit system intents.
@@ -59,7 +60,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 ## Quick Installation & In-App Updates
 
-1. Download [**`BimmerDash-v1.9.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+1. Download [**`BimmerDash-v1.9.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.2.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
 2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
    - Choose your **BMW Chassis** and **Engine / ECU Profile**.
    - Tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).

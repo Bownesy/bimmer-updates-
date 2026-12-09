@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-01T21:32:26Z",
+  "updatedAt": "2026-12-09T20:24:27Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "1.9.1",
-      "versionCode": 31,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.1.apk",
-      "sha256": "cc4fe814b02224da5a7989577772243ac87dc3be97455de6cf130daf2bad6c7d",
-      "sizeBytes": 164554,
-      "notes": "v1.9.1: Pure stealth #000000 matte-black night cluster background + refreshed screenshots."
+      "versionName": "1.9.2",
+      "versionCode": 32,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.2.apk",
+      "sha256": "a48a4658dd880946fc33964d107c1741b936ba751d0919acbb1f75361be3d025",
+      "sizeBytes": 176842,
+      "notes": "v1.9.2: Added MHD / THOR Wi-Fi (K+DCAN & ENET HSFZ) and Wi-Fi ELM327 dongle support."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",
-      "versionName": "0.3.0",
-      "versionCode": 13,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk",
-      "sha256": "348eeaef0214077fe57f990c04749504aa2875d3454bce6aaf26b1c4d5804a9e",
-      "sizeBytes": 156196,
-      "notes": "v0.3.0: Native offline FiiO JA11 5-Band Hardware USB HID PEQ Studio, live biquad curve, cabin presets & Save to Flash."
+      "versionName": "0.3.1",
+      "versionCode": 14,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.1.apk",
+      "sha256": "8120f869148e367026599307f7ca7d787dcc8e60edb1e1bcd778c1ea8b92c8c3",
+      "sizeBytes": 160292,
+      "notes": "v0.3.1: Fixed standard KSW harness AUX audio routing (SRC_ALL_APP 0x0D + ANDROID_MODE), Android volume slider & rootless EQ fallback."
     }
   }
 }
