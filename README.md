@@ -114,12 +114,12 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 - **Multi-Page Sliding Cockpit + BMW iDrive Rotary Control:** Smooth side-swipe & rotary-dial navigation across Page 1 & Page 2 with zero infinity scroll (rotating left past Tile 0 enters the outer left dock). Only `Android Auto & Maps` is locked — all 10 other slots can hold any built-in live widget or installed Android app.
 - **Unified 4-Source Now Playing & Transport Controls:** Live Track Title, Artist, Album Art, and background media controls across ZLink Android Auto / CarPlay, Head-Unit MediaSession apps, KSW USB Music (ID3 + embedded art), and Phone Bluetooth AVRCP.
 - **Automatic BMW Chassis & iDrive Detection:** Reads KSW `CarDisplayParam` + `ProtocolData` automatically (e.g. `BMW E60 · CCC`, `BMW E92 · CIC`, `BMW E70 · CIC`, `BMW F48 · NBT`).
-- **Auto `HiFi` (USB DAC) / `LoFi` (Analog AUX) Audio Engine:** Automatically detects any USB Audio DAC with live master USB volume (`0–15`), safe-volume unclamp (`audio.safemedia.bypass`), and 1-tap USB DAC hardware companion launch — or falls back cleanly to built-in KSW head-unit DSP EQ (`LoFi`).
+- **Auto `HiFi` (USB DAC) / `LoFi` (Standard KSW AUX) Audio Engine:** Automatically detects any USB Audio DAC with live master USB volume (`0–15`), safe-volume unclamp (`audio.safemedia.bypass`), and 1-tap USB DAC hardware companion launch — or routes standard KSW harness AUX audio (`SRC_ALL_APP 0x0D` + `ANDROID_MODE`) cleanly with an **Android Vol (`0–15`)**, KSW DSP EQ, and **↻ SYNC AUX** control (`LoFi`).
 - **PIN-Protected Real KSW Factory Settings + Reversible 1-Tap Debloat:** Complete 4-tab KSW hardware settings bridge (full read/write `Settings.System` + custom PIN) plus 1-tap reversible OS debloat & speed tuning.
 
 ### Bimmer-OS Installation & Compatibility Guide
 
-1. Download [**`BimmerOS-v0.3.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.0.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
+1. Download [**`BimmerOS-v0.3.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
 2. Open **Bimmer-OS → Setup (`⚙`)** and tap **`🏠 SET DEFAULT HOME`** to select **Bimmer-OS** as your default Android Home Launcher (bypasses KSW's hidden Android Settings menu in one tap).
 3. **Unrooted vs Rooted Head Units:**
    - **Unrooted Stock Head Units:** Full G-Series Home Launcher, iDrive rotary navigation, customizable widget/app tiles, live 25 Hz BMW CANBUS + BimmerDash OBD2 telemetry, ZLink Wireless Android Auto / USB / Phone BT Now Playing & media controls, USB DAC detection & live volume slider, OEM BMW iDrive switching, and OTA updates all work **with zero root**.
