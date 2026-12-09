@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-09T20:24:27Z",
+  "updatedAt": "2026-12-09T20:27:39Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
@@ -13,12 +13,12 @@
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",
-      "versionName": "0.3.1",
-      "versionCode": 14,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.1.apk",
-      "sha256": "8120f869148e367026599307f7ca7d787dcc8e60edb1e1bcd778c1ea8b92c8c3",
+      "versionName": "0.3.2",
+      "versionCode": 15,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk",
+      "sha256": "4e77c321a697dd934c39946ed88f5cb88daa1713e8d23be90cbc665f9b222ca0",
       "sizeBytes": 160292,
-      "notes": "v0.3.1: Fixed standard KSW harness AUX audio routing (SRC_ALL_APP 0x0D + ANDROID_MODE), Android volume slider & rootless EQ fallback."
+      "notes": "v0.3.2: First-tap Android Auto / CarPlay app chooser (ZLink, HUR, AutoKit, etc.) + KSW AUX audio routing fix."
     }
   }
 }

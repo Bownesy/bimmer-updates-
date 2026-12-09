@@ -10,7 +10,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 | Application | Latest Version | Direct APK Download | Dedicated Guide |
 | :--- | :---: | :---: | :---: |
 | **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.2`** | [**Download `BimmerDash-v1.9.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.2.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
-| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.1`** | [**Download `BimmerOS-v0.3.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.1.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
+| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.2`** | [**Download `BimmerOS-v0.3.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
 
 - **OTA Manifest Feed:** [`manifest.json`](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/manifest.json)
 - **In-App OTA Updates:** Once installed, future releases can be downloaded, SHA-256 verified, and installed in **one tap** directly inside either app:
@@ -75,7 +75,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 ---
 
-# 2. Bimmer-OS (`v0.3.1`)
+# 2. Bimmer-OS (`v0.3.2`)
 
 **Pure Matte-Black BMW G-Series Inspired Android Home Launcher (`CATEGORY_HOME`) for `1280×480` KSW Head Units**
 
@@ -91,7 +91,10 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 | **HiFi USB Audio DAC (FiiO JA11 5-Band PEQ Studio)** | **PIN-Unlocked KSW Hardware Factory Settings** |
 | ![HiFi USB DAC](docs/screenshots/bos_05_hifi_dac.png) | ![KSW Factory Settings](docs/screenshots/bos_06_factory_settings.png) |
 
-### Bimmer-OS Highlights (`v0.3.1`)
+### Bimmer-OS Highlights (`v0.3.2`)
+
+- **First-Tap Android Auto / CarPlay App Chooser:**
+  - Tapping the Android Auto / CarPlay shortcut prompts you on first click to pick your installed head-unit app (`ZLink`, `ZLink5`, `Headunit Reloaded`, `AutoKit`, `Carlinkit`, `TLink`, `SpeedPlay`, etc.), changeable anytime under **Setup → Android Auto / CarPlay App**.
 
 - **Standard KSW Harness AUX Audio Fix (No USB DAC Required):**
   - Automatically switches `wits_pms` (`CenterService`) to Android/All-Apps audio (`SRC_ALL_APP 0x0D` + `ANDROID_MODE`), fixes OEM iDrive entry/exit (`CAR_MODE 601`), unmutes Android `STREAM_MUSIC`, and adds an **Android Vol (`0–15`)** slider + 1-tap **`↻ SYNC AUX`** button inside **LoFi AUX**.

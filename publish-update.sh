@@ -6,7 +6,7 @@ DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
 NOTES_DASH="v1.9.2: Added MHD / THOR Wi-Fi (K+DCAN & ENET HSFZ) and Wi-Fi ELM327 dongle support."
-NOTES_OS="v0.3.1: Fixed standard KSW harness AUX audio routing (SRC_ALL_APP 0x0D + ANDROID_MODE), Android volume slider & rootless EQ fallback."
+NOTES_OS="v0.3.2: First-tap Android Auto / CarPlay app chooser (ZLink, HUR, AutoKit, etc.) + KSW AUX audio routing fix."
 DO_PUSH=0
 
 while [[ $# -gt 0 ]]; do
