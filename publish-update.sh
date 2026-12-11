@@ -5,7 +5,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
-NOTES_DASH="v1.9.3: Fixed BMW DDE6 coolant/oil/IAT/fuel/battery PIDs & rail pressure scaling, EGS 2101 sump temp, and removed fake +4°C oil fallback."
+NOTES_DASH="v1.9.4: Fixed Mode 01 CAN 11/500 & ELM327 v1.3a (N54/N55/N57) init/resync loop, probe header cleanup, PID bitmap filtering, and OBD RPM/Speed fallback."
 NOTES_OS="v0.3.2: First-tap Android Auto / CarPlay app chooser (ZLink, HUR, AutoKit, etc.) + KSW AUX audio routing fix."
 DO_PUSH=0
 

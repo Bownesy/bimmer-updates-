@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T10:30:59Z",
+  "updatedAt": "2026-12-11T22:37:53Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "1.9.3",
-      "versionCode": 33,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.3.apk",
-      "sha256": "cdfe59842660c2a30023a22316038d0955c2ec9db9780f752c2d3719618e751e",
-      "sizeBytes": 176842,
-      "notes": "v1.9.3: Fixed BMW DDE6 coolant/oil/IAT/fuel/battery PIDs & rail pressure scaling, EGS 2101 sump temp, and removed fake +4\u00b0C oil fallback."
+      "versionName": "1.9.4",
+      "versionCode": 34,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.4.apk",
+      "sha256": "7c8223a7218fcaedbf2cb76d1e2d9fb5a766cfd1767909a6508f4f081377de17",
+      "sizeBytes": 180938,
+      "notes": "v1.9.4: Fixed Mode 01 CAN 11/500 & ELM327 v1.3a (N54/N55/N57) init/resync loop, probe header cleanup, PID bitmap filtering, and OBD RPM/Speed fallback."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",
