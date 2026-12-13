@@ -9,8 +9,8 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 | Application | Latest Version | Direct APK Download | Dedicated Guide |
 | :--- | :---: | :---: | :---: |
-| **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.4`** | [**Download `BimmerDash-v1.9.4.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.4.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
-| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.2`** | [**Download `BimmerOS-v0.3.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
+| **BimmerDash** *(Digital Telemetry Cluster, 15-ECU Diagnostics & Floating HUD)* | **`v1.9.5`** | [**Download `BimmerDash-v1.9.5.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
+| **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.3`** | [**Download `BimmerOS-v0.3.3.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.3.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
 
 - **OTA Manifest Feed:** [`manifest.json`](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/manifest.json)
 - **In-App OTA Updates:** Once installed, future releases can be downloaded, SHA-256 verified, and installed in **one tap** directly inside either app:
@@ -19,7 +19,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 ---
 
-# 1. BimmerDash (`v1.9.4`)
+# 1. BimmerDash (`v1.9.5`)
 
 **Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
 
@@ -65,7 +65,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 - **Supported (MHD / THOR & Wi-Fi OBD2):** **MHD Universal Wi-Fi**, **MHD Orange (E-Series K+DCAN TCP `:23`)**, **MHD Black (ENET HSFZ `:6801`)**, **THOR Wi-Fi (`192.168.4.1:23`)**, and **Wi-Fi ELM327 (`192.168.0.10:35000`)** — pick **`MHD / THOR Wi-Fi`** or **`Wi-Fi ELM327`** under **`⚙ CAR` → `OBD TRANSPORT`**.
 - **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** OBD adapters over `gocsdk`.
 - **Step-by-Step Installation:**
-  1. Download [**`BimmerDash-v1.9.4.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.4.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+  1. Download [**`BimmerDash-v1.9.5.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
   2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
      - Choose your **BMW Chassis** and **Engine / ECU Profile**.
      - Make sure your phone is **not** actively connected to the OBD dongle, then tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).
@@ -75,7 +75,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 ---
 
-# 2. Bimmer-OS (`v0.3.2`)
+# 2. Bimmer-OS (`v0.3.3`)
 
 **Pure Matte-Black BMW G-Series Inspired Android Home Launcher (`CATEGORY_HOME`) for `1280×480` KSW Head Units**
 
@@ -91,7 +91,7 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 | **HiFi USB Audio DAC (FiiO JA11 5-Band PEQ Studio)** | **PIN-Unlocked KSW Hardware Factory Settings** |
 | ![HiFi USB DAC](docs/screenshots/bos_05_hifi_dac.png) | ![KSW Factory Settings](docs/screenshots/bos_06_factory_settings.png) |
 
-### Bimmer-OS Highlights (`v0.3.2`)
+### Bimmer-OS Highlights (`v0.3.3`)
 
 - **First-Tap Android Auto / CarPlay App Chooser:**
   - Tapping the Android Auto / CarPlay shortcut prompts you on first click to pick your installed head-unit app (`ZLink`, `ZLink5`, `Headunit Reloaded`, `AutoKit`, `Carlinkit`, `TLink`, `SpeedPlay`, etc.), changeable anytime under **Setup → Android Auto / CarPlay App**.
@@ -119,7 +119,7 @@ Bimmer-OS replaces the stock KSW launcher with a zero-glare matte-black BMW G-Se
 
 ### Bimmer-OS Installation & Compatibility Guide
 
-1. Download [**`BimmerOS-v0.3.2.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
+1. Download [**`BimmerOS-v0.3.3.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.3.apk) and install it on your head unit (or install/update it directly from Bimmer-OS's built-in OTA updater).
 2. Open **Bimmer-OS → Setup (`⚙`)** and tap **`🏠 SET DEFAULT HOME`** to select **Bimmer-OS** as your default Android Home Launcher (bypasses KSW's hidden Android Settings menu in one tap).
 3. **Unrooted vs Rooted Head Units:**
    - **Unrooted Stock Head Units:** Full G-Series Home Launcher, iDrive rotary navigation, customizable widget/app tiles, live 25 Hz BMW CANBUS + BimmerDash OBD2 telemetry, ZLink Wireless Android Auto / USB / Phone BT Now Playing & media controls, USB DAC detection & live volume slider, OEM BMW iDrive switching, and OTA updates all work **with zero root**.

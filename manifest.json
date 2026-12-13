@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T22:37:53Z",
+  "updatedAt": "2026-12-13T16:45:10Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "1.9.4",
-      "versionCode": 34,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.4.apk",
-      "sha256": "7c8223a7218fcaedbf2cb76d1e2d9fb5a766cfd1767909a6508f4f081377de17",
-      "sizeBytes": 180938,
-      "notes": "v1.9.4: Fixed Mode 01 CAN 11/500 & ELM327 v1.3a (N54/N55/N57) init/resync loop, probe header cleanup, PID bitmap filtering, and OBD RPM/Speed fallback."
+      "versionName": "1.9.5",
+      "versionCode": 35,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk",
+      "sha256": "0696a275160fb86f7a660079932edcd42f2d5b9e7350e26cefb9df9032c8fd5e",
+      "sizeBytes": 185034,
+      "notes": "v1.9.5: Sport+ IAT now reads DDE6 Charge-Air Temp (2C1000AE) with airbox fallback, instant IAT/Fuel Temp on connect, TOENS warm 0C oil guard, and reliable Track ID (ZLink + AVRCP retry + no idle MediaSession hijack)."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",
-      "versionName": "0.3.2",
-      "versionCode": 15,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.2.apk",
-      "sha256": "4e77c321a697dd934c39946ed88f5cb88daa1713e8d23be90cbc665f9b222ca0",
-      "sizeBytes": 160292,
-      "notes": "v0.3.2: First-tap Android Auto / CarPlay app chooser (ZLink, HUR, AutoKit, etc.) + KSW AUX audio routing fix."
+      "versionName": "0.3.3",
+      "versionCode": 16,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.3.apk",
+      "sha256": "c6977cd701a00b32096d83ea540d9d80de8535c1233402937e434905cb68afb3",
+      "sizeBytes": 164388,
+      "notes": "v0.3.3: Reliable Now Playing Track ID across Phone BT, ZLink Android Auto & head-unit apps (fixes HiFi/LoFi pill overwrite, goc_serial resume race, stale MediaSession hijack & ZLink album-art bleed)."
     }
   }
 }
