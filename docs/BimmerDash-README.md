@@ -1,8 +1,8 @@
-# BimmerDash (`v1.9.5`) — Complete User & Technical Guide
+# BimmerDash (`v2.0.0`) — Complete User & Technical Guide
 
 **Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
 
-[**⬇ Download Latest `BimmerDash-v1.9.5.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk)
+[**⬇ Download Latest `BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk)
 
 BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×480` widescreen) into a modern digital instrument cluster with live **25 Hz CANBUS** telemetry, **BMW D-CAN / OBD-II** gauges, **ZLink Wireless Android Auto coexistence**, and a draggable **Floating HUD Overlay** — **all in a single standalone APK with ZERO root required**.
 
@@ -35,7 +35,8 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
   - Top-down vector vehicle graphics with live animated doors/bonnet/boot for **E60**, **E61 Touring**, **E90**, **E92 Coupe**, **E70 X5**, **E82 Coupe**, **F10**, and **F30**.
   - Presets for `M57 535d/335d`, `M57 530d/330d`, `N57/N47 Diesel`, `N54/N55 Turbo Petrol`, `N52/S65 NA Petrol`, and `Universal BMW OBD-II`.
   - Clean whole-number tachometer scale, live instantaneous MPG / L/100km swing gauge, Sport HP/Nm dials, and **SPORT+ Track Telemetry** (dual BMW dials + M converging shift-light bar + 2×2 live ECU telemetry grid for Boost, Power/Torque, Fuel Rail + Fuel Temp, Intake Air Temp + Barometric Pressure, and Coolant/Oil/Gearbox/Battery strip).
-- **15-Module BMW Diagnostics (`DIAG`), Live Sensors (`SENSORS`) & Service Status (`SERVICE`):**
+- **15-Module BMW Diagnostics (`DIAG`), Tuner Datalogger & Road Dyno (`DYNO`), Live Sensors (`SENSORS`) & Service Status (`SERVICE`):**
+  - **Tuner Datalogger, Road Dyno PDF & xHP Shift Advisor (`DYNO`):** High-rate `CSV` datalogger capturing RPM, CAN Speed, Gear, Boost Actual/Target, Rail Actual/Target, Air Mass Actual/Expected (`mg/stk` + `kg/h`), Charge-Air IAT, Coolant, Oil, Fuel Temp, EGS Oil, Baro, Ambient, and Battery into `/Download/BimmerDash/`. Automatically plots & exports an `SAE J1349` corrected **BimmerDash // Performance Lab** vector **PDF Dyno Sheet** on Stop (with tap-to-replay on any saved `.csv`), computes optimal `1→2`..`5→6` **xHP WOT shift RPMs**, includes stationary **`✨ DEMO DYNO`**, and serves files over **`:8765` Wi-Fi Share**.
   - **Multi-Module Diagnostics:** 100% on-demand scan across 15 BMW D-CAN ECUs (`DDE/DME`, `EGS`, `DSC`, `KOMBI`, `CAS`, `TLC`, `FLA/AFS`, `HUD`, `PDC`, `LM/FRM`, `IHKA`, `KGM/JBE`, `SZL`, `MOSTGW`, `CCC/CIC`) with built-in BMW hex DTC descriptions + per-module or Clear All fault memory (plus universal OBD-II Mode 03/04 fallback).
   - **Live Sensors Dashboard:** 12-card multi-ECU live telemetry including Boost, Barometric Pressure, Fuel Rail Pressure, Fuel Temp, Coolant, Intake Air Temp (IAT), Engine Oil, 6HP Gearbox Sump Oil Temp, Power/Torque, Battery Health, Instant Fuel Economy, and KOMBI Odometer.
   - **Service Status (CBS):** Reads real KOMBI (`0x60`) odometer & date/time, battery & thermal health, and resettable BMW service countdown trackers.
@@ -60,7 +61,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 ## Quick Installation & In-App Updates
 
-1. Download [**`BimmerDash-v1.9.5.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+1. Download [**`BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
 2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
    - Choose your **BMW Chassis** and **Engine / ECU Profile**.
    - Tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).

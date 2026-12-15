@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T16:45:10Z",
+  "updatedAt": "2026-12-15T19:16:25Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "1.9.5",
-      "versionCode": 35,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v1.9.5.apk",
-      "sha256": "0696a275160fb86f7a660079932edcd42f2d5b9e7350e26cefb9df9032c8fd5e",
-      "sizeBytes": 185034,
-      "notes": "v1.9.5: Sport+ IAT now reads DDE6 Charge-Air Temp (2C1000AE) with airbox fallback, instant IAT/Fuel Temp on connect, TOENS warm 0C oil guard, and reliable Track ID (ZLink + AVRCP retry + no idle MediaSession hijack)."
+      "versionName": "2.0.0",
+      "versionCode": 37,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk",
+      "sha256": "ddb90cd6ed3bf423023e40e78e5de3a34d580097a71ebbd887cb8eb6c3830485",
+      "sizeBytes": 225994,
+      "notes": "v2.0.0: Built-in Tuner Datalogger (high-rate CSV with Boost/Rail Act & Target, AirMass Act/Exp, Charge IAT & EGS Oil), SAE J1349 Road Dyno & Vector PDF Sheet generator, xHP WOT Shift-Point Advisor, tap-to-plot saved CSV replay, stationary Demo Dyno, and :8765 Local Wi-Fi File Share."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",

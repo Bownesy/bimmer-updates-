@@ -5,7 +5,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
-NOTES_DASH="v1.9.5: Sport+ IAT now reads DDE6 Charge-Air Temp (2C1000AE) with airbox fallback, instant IAT/Fuel Temp on connect, TOENS warm 0C oil guard, and reliable Track ID (ZLink + AVRCP retry + no idle MediaSession hijack)."
+NOTES_DASH="v2.0.0: Built-in Tuner Datalogger (high-rate CSV with Boost/Rail Act & Target, AirMass Act/Exp, Charge IAT & EGS Oil), SAE J1349 Road Dyno & Vector PDF Sheet generator, xHP WOT Shift-Point Advisor, tap-to-plot saved CSV replay, stationary Demo Dyno, and :8765 Local Wi-Fi File Share."
 NOTES_OS="v0.3.3: Reliable Now Playing Track ID across Phone BT, ZLink Android Auto & head-unit apps (fixes HiFi/LoFi pill overwrite, goc_serial resume race, stale MediaSession hijack & ZLink album-art bleed)."
 DO_PUSH=0
 
