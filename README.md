@@ -9,7 +9,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 | Application | Latest Version | Direct APK Download | Dedicated Guide |
 | :--- | :---: | :---: | :---: |
-| **BimmerDash** *(Digital Telemetry Cluster, Road Dyno + Datalogger & 15-ECU Diagnostics)* | **`v2.0.0`** | [**Download `BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
+| **BimmerDash** *(Digital Telemetry Cluster, Road Dyno + Datalogger & 15-ECU Diagnostics)* | **`v2.0.1`** | [**Download `BimmerDash-v2.0.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.1.apk) | [BimmerDash Full Guide](docs/BimmerDash-README.md) |
 | **Bimmer-OS** *(Pure Matte-Black G-Series Home Launcher & HiFi DAC Engine)* | **`v0.3.3`** | [**Download `BimmerOS-v0.3.3.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerOS-v0.3.3.apk) | [Bimmer-OS Full Guide](docs/BimmerOS-README.md) |
 
 - **OTA Manifest Feed:** [`manifest.json`](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/manifest.json)
@@ -19,7 +19,7 @@ The main program is BimmerDash, BimmerOS will work without it but a vast amount 
 
 ---
 
-# 1. BimmerDash (`v2.0.0`)
+# 1. BimmerDash (`v2.0.1`)
 
 **Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
 
@@ -56,8 +56,8 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
   - **Live Sensors Dashboard:** 12-card multi-ECU live telemetry including Boost, Barometric Pressure, Fuel Rail Pressure, Fuel Temp, Coolant, Intake Air Temp (IAT), Engine Oil, 6HP Gearbox Sump Oil Temp, Power/Torque, Battery Health, Instant Fuel Economy, and KOMBI Odometer.
   - **Service Status (CBS):** Reads real KOMBI (`0x60`) odometer & date/time, battery & thermal health, and resettable BMW service countdown trackers.
   - **Night Auto-Dim & ACC Standby Protection:** Follows head-unit headlight dimming, cleanly pauses Bluetooth SPP during short ACC stops (`SCREEN_OFF`), and automatically self-heals `gocsdk` / ELM327 in-band.
-- **Draggable Floating HUD Overlay, In-App OTA Updater & Cross-App Sync:**
-  - Float live Speed, Boost, Coolant, Oil, Rail Pressure, HP/Nm, and Door Alerts over ZLink Android Auto / Maps, with optional **Auto-HUD** inside `⚙ CAR` and two-way `MPH`/`KM/H` + `RHD`/`LHD` unit synchronization with **Bimmer-OS**.
+- **Condensed Temps-Only Floating HUD Overlay, In-App OTA Updater & Cross-App Sync:**
+  - Float large, driver-distance readable **`22sp` bold** live temps (**`CLT · OIL · IAT · EGS`** with red overheat thresholds and Door Alerts) over ZLink Android Auto / Maps, with larger thumb-friendly **`CAR` setup pills**, optional **Auto-HUD** inside `⚙ CAR`, and two-way `MPH`/`KM/H` + `RHD`/`LHD` unit synchronization with **Bimmer-OS**.
   - Built-in **SHA-256 verified OTA Updater** (`⚙ CAR` → `⬇ UPDATE`).
 
 ### Supported OBD2 Adapters & Setup Guide
@@ -66,7 +66,7 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 - **Supported (MHD / THOR & Wi-Fi OBD2):** **MHD Universal Wi-Fi**, **MHD Orange (E-Series K+DCAN TCP `:23`)**, **MHD Black (ENET HSFZ `:6801`)**, **THOR Wi-Fi (`192.168.4.1:23`)**, and **Wi-Fi ELM327 (`192.168.0.10:35000`)** — pick **`MHD / THOR Wi-Fi`** or **`Wi-Fi ELM327`** under **`⚙ CAR` → `OBD TRANSPORT`**.
 - **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** OBD adapters over `gocsdk`.
 - **Step-by-Step Installation:**
-  1. Download [**`BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+  1. Download [**`BimmerDash-v2.0.1.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.1.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
   2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
      - Choose your **BMW Chassis** and **Engine / ECU Profile**.
      - Make sure your phone is **not** actively connected to the OBD dongle, then tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).

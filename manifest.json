@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T19:20:36Z",
+  "updatedAt": "2026-12-20T16:22:26Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "2.0.0",
-      "versionCode": 38,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk",
-      "sha256": "a0cd0d8725bf3939a5d800e00a982fb6613196e56c4cc2fa495cb2ac8bd9d26d",
+      "versionName": "2.0.1",
+      "versionCode": 39,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.1.apk",
+      "sha256": "3788161ee054a3e0d013e814350518ddd6df1441a6baf9336bf14cb17e40990d",
       "sizeBytes": 225994,
-      "notes": "v2.0.0: Built-in Tuner Datalogger (high-rate CSV with Boost/Rail Act & Target, AirMass Act/Exp, Charge IAT & EGS Oil), SAE J1349 Road Dyno & Vector PDF Sheet generator, xHP WOT Shift-Point Advisor, tap-to-plot saved CSV replay, stationary Demo Dyno, and :8765 Local Wi-Fi File Share."
+      "notes": "v2.0.1: Condensed temps-only floating HUD (large 22sp bold CLT, OIL, IAT & auto-showing EGS temps with overheat alerts + door warning) and bigger, more readable CAR setup toggle pills (2-row engine profiles + larger touch targets)."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",

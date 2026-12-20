@@ -1,10 +1,8 @@
-# BimmerDash (`v2.0.0`) — Complete User & Technical Guide
+# BimmerDash (`v2.0.1`)
 
-**Digital Telemetry Cluster, 15-Module BMW Diagnostics & Floating HUD for BMW Android Head Units (`CCC · CIC · NBT · EVO`)**
+**Digital Telemetry Cluster & Floating HUD for BMW Android Head Units (CCC · CIC · NBT · EVO)**
 
-[**⬇ Download Latest `BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk)
-
-BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×480` widescreen) into a modern digital instrument cluster with live **25 Hz CANBUS** telemetry, **BMW D-CAN / OBD-II** gauges, **ZLink Wireless Android Auto coexistence**, and a draggable **Floating HUD Overlay** — **all in a single standalone APK with ZERO root required**.
+BimmerDash turns aftermarket Snapdragon/KSW BMW Android head units (`1280×480` widescreen) into a modern digital instrument cluster with live **25 Hz CANBUS** telemetry, **BMW D-CAN / OBD-II** gauges, **ZLink Wireless Android Auto coexistence**, and a draggable **Floating HUD Overlay** — **all in a single standalone APK with ZERO root required**.
 
 ---
 
@@ -12,19 +10,19 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 
 | Comfort Mode (Live D-CAN + Boost) | Sport Mode (Dual Power & Torque Dials) |
 | :---: | :---: |
-| ![Comfort Mode](screenshots/bd_01_comfort.png) | ![Sport Mode](screenshots/bd_02_sport.png) |
+| ![Comfort Mode](docs/screenshots/bd_01_comfort.png) | ![Sport Mode](docs/screenshots/bd_02_sport.png) |
 | **Sport+ Track Mode (M Shift Lights + 2×2 ECU Grid)** | **Live Sensors (12-Card DDE6 · 6HP EGS · KOMBI)** |
-| ![Sport+ Mode](screenshots/bd_03_sportplus.png) | ![Live Sensors](screenshots/bd_04_sensors.png) |
+| ![Sport+ Mode](docs/screenshots/bd_03_sportplus.png) | ![Live Sensors](docs/screenshots/bd_04_sensors.png) |
 | **15-Module BMW Diagnostics (Read & Clear DTCs)** | **Vehicle & OBD Setup (8 Chassis · 6 Engine Profiles)** |
-| ![15-Module Diagnostics](screenshots/bd_05_diag.png) | ![Vehicle & OBD Setup](screenshots/bd_06_setup.png) |
+| ![15-Module Diagnostics](docs/screenshots/bd_05_diag.png) | ![Vehicle & OBD Setup](docs/screenshots/bd_06_setup.png) |
 
 ---
 
 ## Key Features
 
 - **Works Alongside Stock ZLink Wireless Android Auto (No Root!):**
-  - Connects directly to Bluetooth OBD adapters (`vLinker BM+`, `Carista`, `ELM327`, `OBDII`, etc.) through stock KSW `gocsdk`'s built-in `/dev/socket/goc_spp` bridge — keeping ZLink Wireless Android Auto / CarPlay and factory hands-free Bluetooth 100% untouched.
-  - Built-in **`SCAN`** discovery (`AT#MX` + `AT#SD` via `/dev/socket/goc_serial`) lets you find and select your OBD adapter right inside the app, even on locked-down head units where Android Bluetooth settings are hidden.
+  - Connects directly to Bluetooth OBD adapters (`vLinker BM+`, `ELM327`, `OBDII`, etc.) through stock KSW `gocsdk`'s built-in `/dev/socket/goc_spp` bridge — keeping ZLink Wireless Android Auto / CarPlay and factory hands-free Bluetooth 100% untouched.
+  - Built-in **`SCAN`** discovery (`AT#SD` via `/dev/socket/goc_serial`) lets you find and select your OBD adapter right inside the app, even on locked-down head units where Android Bluetooth settings are hidden.
   - Automatic fallback to standard Android Native Bluetooth RFCOMM on unlocked / non-KSW units.
 - **25 Hz Wired KSW CANBUS Telemetry:**
   - Zero-lag Speed, RPM, Fuel Level, Range, Ambient Temperature, Handbrake, Seatbelt, and live individual Door / Bonnet / Boot open warnings via `wits_pms`.
@@ -36,14 +34,13 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
   - Presets for `M57 535d/335d`, `M57 530d/330d`, `N57/N47 Diesel`, `N54/N55 Turbo Petrol`, `N52/S65 NA Petrol`, and `Universal BMW OBD-II`.
   - Clean whole-number tachometer scale, live instantaneous MPG / L/100km swing gauge, Sport HP/Nm dials, and **SPORT+ Track Telemetry** (dual BMW dials + M converging shift-light bar + 2×2 live ECU telemetry grid for Boost, Power/Torque, Fuel Rail + Fuel Temp, Intake Air Temp + Barometric Pressure, and Coolant/Oil/Gearbox/Battery strip).
 - **15-Module BMW Diagnostics (`DIAG`), Tuner Datalogger & Road Dyno (`DYNO`), Live Sensors (`SENSORS`) & Service Status (`SERVICE`):**
-  - **Tuner Datalogger, Road Dyno PDF & xHP Shift Advisor (`DYNO`):** High-rate `CSV` datalogger capturing RPM, CAN Speed, Gear, Boost Actual/Target, Rail Actual/Target, Air Mass Actual/Expected (`mg/stk` + `kg/h`), Charge-Air IAT, Coolant, Oil, Fuel Temp, EGS Oil, Baro, Ambient, and Battery into `/Download/BimmerDash/`. Automatically plots & exports an `SAE J1349` corrected **BimmerDash // Performance Lab** vector **PDF Dyno Sheet** on Stop (with tap-to-replay on any saved `.csv`), computes optimal `1→2`..`5→6` **xHP WOT shift RPMs**, includes stationary **`✨ DEMO DYNO`**, and serves files over **`:8765` Wi-Fi Share**.
+  - **Tuner Datalogger, Road Dyno PDF & xHP Shift Advisor (`DYNO`):** High-rate `CSV` datalogger capturing RPM, CAN Speed, Gear, Boost Actual/Target, Rail Actual/Target, Air Mass Actual/Expected (`mg/stk` + `kg/h`), Charge-Air IAT, Coolant, Oil, Fuel Temp, EGS Oil, Baro, Ambient, and Battery into `/Download/BimmerDash/`. Automatically analyzes continuous road pulls (`SAE J1349` corrected HP/Nm/Boost/Rail curve), calculates optimal `1→2`..`5→6` **xHP WOT shift RPMs** from wheel-torque crossover, exports an A4 landscape **BimmerDash // Performance Lab** vector **PDF Dyno Sheet**, lets you tap any saved `.csv` to re-plot/export anytime, includes a stationary **`✨ DEMO DYNO`** preview, and hosts an embedded **`:8765` Wi-Fi Share** server to download logs & PDFs straight to your phone/PC browser.
   - **Multi-Module Diagnostics:** 100% on-demand scan across 15 BMW D-CAN ECUs (`DDE/DME`, `EGS`, `DSC`, `KOMBI`, `CAS`, `TLC`, `FLA/AFS`, `HUD`, `PDC`, `LM/FRM`, `IHKA`, `KGM/JBE`, `SZL`, `MOSTGW`, `CCC/CIC`) with built-in BMW hex DTC descriptions + per-module or Clear All fault memory (plus universal OBD-II Mode 03/04 fallback).
   - **Live Sensors Dashboard:** 12-card multi-ECU live telemetry including Boost, Barometric Pressure, Fuel Rail Pressure, Fuel Temp, Coolant, Intake Air Temp (IAT), Engine Oil, 6HP Gearbox Sump Oil Temp, Power/Torque, Battery Health, Instant Fuel Economy, and KOMBI Odometer.
   - **Service Status (CBS):** Reads real KOMBI (`0x60`) odometer & date/time, battery & thermal health, and resettable BMW service countdown trackers.
   - **Night Auto-Dim & ACC Standby Protection:** Follows head-unit headlight dimming, cleanly pauses Bluetooth SPP during short ACC stops (`SCREEN_OFF`), and automatically self-heals `gocsdk` / ELM327 in-band.
-- **Draggable Floating HUD Overlay, In-App OTA Updater & Cross-App Sync:**
-  - Float live Speed, Boost, Coolant, Oil, Rail Pressure, HP/Nm, and Door Alerts over ZLink Android Auto / Maps, with optional **Auto-HUD** inside `⚙ CAR` and two-way `MPH`/`KM/H` + `RHD`/`LHD` unit synchronization with **Bimmer-OS**.
-  - Built-in **SHA-256 verified OTA Updater** (`⚙ CAR` → `⬇ UPDATE`).
+- **Condensed Temps-Only Floating HUD Overlay & Cross-App Sync:**
+  - Float large, driver-distance readable **`22sp` bold** live temps (**`CLT · OIL · IAT · EGS`** with red overheat thresholds and Door Alerts) over ZLink Android Auto / Maps, with larger thumb-friendly **`CAR` setup pills**, optional **Auto-HUD** inside `⚙ CAR`, and two-way `MPH`/`KM/H` + `RHD`/`LHD` unit synchronization with **Bimmer-OS**.
   - Live Now Playing Track ID bar (MediaSession + Bluetooth AVRCP).
 
 ---
@@ -51,21 +48,50 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 ## Supported OBD2 Adapters
 
 - **Supported (Classic Bluetooth SPP / Dual-Mode):** Any **Classic Bluetooth (`BT 2.0 / 3.0` SPP)** or **Dual-Mode (`BT 3.0 + BLE`)** OBD2 adapter — including **Vgate vLinker BM / MC+ (BT 3.0 / Dual-Mode)**, **Carista OBD2**, **Vgate iCar Pro BT 3.0 / 2S**, **OBDLink LX / MX+**, **Veepeak Mini Bluetooth (Android)**, and standard **ELM327 Bluetooth (`OBDII` / `V-LINK`)** dongles.
-- **Supported (MHD / THOR & Wi-Fi OBD2):** **MHD Universal Wi-Fi**, **MHD Orange (E-Series K+DCAN TCP `:23`)**, **MHD Black (ENET HSFZ `:6801`)**, **THOR Wi-Fi (`192.168.4.1:23`)**, and **Generic Wi-Fi ELM327 (`192.168.0.10:35000`)** — select **`MHD / THOR Wi-Fi`** or **`Wi-Fi ELM327`** under **`⚙ CAR` → `OBD TRANSPORT`** and tap **`PROBE`**.
+- **Supported (MHD / THOR & Wi-Fi OBD2):** **MHD Universal Wi-Fi**, **MHD Orange (E-Series K+DCAN TCP `:23`)**, **MHD Black (ENET HSFZ `:6801`)**, **THOR Wi-Fi (`192.168.4.1:23`)**, and **Generic Wi-Fi ELM327 (`192.168.0.10:35000`)** — select **`MHD / THOR Wi-Fi`** or **`Wi-Fi ELM327`** under **`⚙ CAR` → `OBD TRANSPORT`** and tap **`PROBE`** to auto-detect your active Wi-Fi adapter endpoint.
 - **Not Supported on KSW Head Units:** **BLE-only (`Bluetooth 4.0 LE` GATT-only)** OBD adapters over `gocsdk`.
 - **100% Rootless & Works Even When Android Settings Is Hidden:**
-  - **Zero Root Required:** Every feature in BimmerDash — 25 Hz CANBUS, `SCAN` discovery, simultaneous ZLink + D-CAN OBD2, 15-module `DIAG`, `SENSORS`, `SERVICE`, Floating HUD, Track ID, OTA updates, and `AT#P0 → AT#P1` Bluetooth soft-reset — works on **100% unrooted stock head units** *(on rooted units, Bluetooth self-healing also uses fast `gocsdk` worker respawn)*.
-  - **Bypasses Hidden Settings & Phone Filters:** KSW's Phone menu hides non-phone devices and KSW's stock launcher hides the Android `Settings` icon — **`⚙ CAR` → `SCAN`** bonds directly via `gocsdk` (`AT#MX` + `AT#SD` + `/dev/socket/goc_spp`), while **`OVERLAY PERM`** and **`TRACK ID`** jump straight into Android's hidden permission toggle pages via explicit system intents.
+  - **Zero Root Required:** Every feature in BimmerDash — 25 Hz CANBUS, `SCAN` discovery, simultaneous ZLink + D-CAN OBD2, 15-module `DIAG`, `SENSORS`, `SERVICE`, Floating HUD, Track ID, and `AT#P0 → AT#P1` Bluetooth soft-reset — works on **100% unrooted stock head units** *(on rooted units, Bluetooth self-healing also uses fast `gocsdk` worker respawn)*.
+  - **Bypasses Hidden Settings & Phone Filters:** KSW's Phone menu hides non-phone devices and KSW's stock launcher hides the Android `Settings` icon — **`⚙ CAR` → `SCAN`** bonds directly via `gocsdk` (`AT#SD` + `/dev/socket/goc_spp`), while **`OVERLAY PERM`** and **`TRACK ID`** jump straight into Android's hidden permission toggle pages via explicit system intents. *(Tip: Modern BT 3.0 / Dual-Mode adapters bond automatically via SSP; if an older legacy BT 2.0 `OBDII` clone uses a fixed `1234` PIN, set your PIN to `1234` in KSW's Phone Bluetooth menu).*
 
 ---
 
-## Quick Installation & In-App Updates
+## Quick Installation
 
-1. Download [**`BimmerDash-v2.0.0.apk`**](https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.0.apk) and install it on your BMW Android head unit (via USB stick, browser, or `adb install`).
+1. Download the latest **`BimmerDash-v2.0.1.apk`** from the [Releases](../../releases) page and install it on your BMW Android head unit (via USB stick, browser, or `adb install`). Future updates can be installed directly inside the app via **`⚙ CAR` → `⬇ UPDATE`**.
 2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
    - Choose your **BMW Chassis** and **Engine / ECU Profile**.
-   - Tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `CARISTA`, `V-LINK`, `OBDII`).
+   - Tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `V-LINK`, `OBDII`).
    - Optionally tap **`OVERLAY PERM`** (for Floating HUD over ZLink) and **`TRACK ID`**.
    - Tap **`SAVE & APPLY`**.
 3. Tap the left dial to switch **MPH / KM/H**, tap the right dial to cycle **COMFORT / SPORT / SPORT+**, or use the iDrive controller (`Left/Right` = Mode, `Up/Down` = Units, `Click` = Reset Peaks).
-4. **Updating in the Future:** Tap **`⚙ CAR` → `⬇ UPDATE`** whenever your head unit is connected to Wi-Fi or your phone's hotspot.
+
+---
+
+## Building from Source
+
+Requires **JDK 8+** and **Android SDK** (`platforms;android-29` and `build-tools;30.0.3` or newer):
+
+```bash
+export ANDROID_HOME=/path/to/android/sdk
+export JAVA_HOME=/path/to/jdk
+./build.sh
+```
+
+To sign with your own release keystore:
+
+```bash
+KEYSTORE=/path/to/release.jks KEY_ALIAS=myalias KEY_PASS=secret ./build.sh
+```
+
+Output APK is written to `dist/BimmerDash.apk`.
+
+---
+
+## Disclaimer
+
+BimmerDash is an independent open-source enthusiast project and is **not** affiliated with, endorsed by, or sponsored by BMW AG. All chassis codes and model designations are referenced purely for vehicle compatibility. Always keep your eyes on the road and obey local traffic laws.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
