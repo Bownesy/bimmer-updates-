@@ -32,8 +32,10 @@ BimmerDash turns aftermarket Snapdragon/MTK KSW BMW Android head units (`1280×4
 | ![Comfort Mode](docs/screenshots/bd_01_comfort.png) | ![Sport Mode](docs/screenshots/bd_02_sport.png) |
 | **Sport+ Track Mode (M Shift Lights + 2×2 ECU Grid)** | **Live Sensors (12-Card DDE6 · 6HP EGS · KOMBI)** |
 | ![Sport+ Mode](docs/screenshots/bd_03_sportplus.png) | ![Live Sensors](docs/screenshots/bd_04_sensors.png) |
-| **15-Module BMW Diagnostics (Read & Clear DTCs)** | **Vehicle & OBD Setup (8 Chassis · 6 Engine Profiles)** |
+| **15-Module BMW Diagnostics (Read & Clear DTCs)** | **Vehicle & OBD Setup (v2.0.2 · Reboot HU · Larger Pills)** |
 | ![15-Module Diagnostics](docs/screenshots/bd_05_diag.png) | ![Vehicle & OBD Setup](docs/screenshots/bd_06_setup.png) |
+| **Condensed Temps-Only Floating HUD (`22sp` Bold)** | **Tuner Datalogger & Road Dyno (Built-In Demo Preview)** |
+| ![Floating HUD](docs/screenshots/bd_07_hud.png) | ![Road Dyno](docs/screenshots/bd_08_dyno.png) |
 
 ### BimmerDash Key Features
 
