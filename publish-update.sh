@@ -5,7 +5,7 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DASH_DIR="${DASH_DIR:-/home/bones/BimmerDash}"
 OS_DIR="${OS_DIR:-/home/bones/BimmerOS}"
 
-NOTES_DASH="v2.0.1: Condensed temps-only floating HUD (large 22sp bold CLT, OIL, IAT & auto-showing EGS temps with overheat alerts + door warning) and bigger, more readable CAR setup toggle pills (2-row engine profiles + larger touch targets)."
+NOTES_DASH="v2.0.2: Added 2-tap confirm HU REBOOT button inside CAR setup (next to RESET BT; flushes active drive CSV log and cleanly reboots rooted head units to clear hard-wedged Bluetooth stacks)."
 NOTES_OS="v0.3.3: Reliable Now Playing Track ID across Phone BT, ZLink Android Auto & head-unit apps (fixes HiFi/LoFi pill overwrite, goc_serial resume race, stale MediaSession hijack & ZLink album-art bleed)."
 DO_PUSH=0
 

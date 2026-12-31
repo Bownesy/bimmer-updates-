@@ -1,4 +1,4 @@
-# BimmerDash (`v2.0.1`)
+# BimmerDash (`v2.0.2`)
 
 **Digital Telemetry Cluster & Floating HUD for BMW Android Head Units (CCC · CIC · NBT · EVO)**
 
@@ -38,7 +38,7 @@ BimmerDash turns aftermarket Snapdragon/KSW BMW Android head units (`1280×480` 
   - **Multi-Module Diagnostics:** 100% on-demand scan across 15 BMW D-CAN ECUs (`DDE/DME`, `EGS`, `DSC`, `KOMBI`, `CAS`, `TLC`, `FLA/AFS`, `HUD`, `PDC`, `LM/FRM`, `IHKA`, `KGM/JBE`, `SZL`, `MOSTGW`, `CCC/CIC`) with built-in BMW hex DTC descriptions + per-module or Clear All fault memory (plus universal OBD-II Mode 03/04 fallback).
   - **Live Sensors Dashboard:** 12-card multi-ECU live telemetry including Boost, Barometric Pressure, Fuel Rail Pressure, Fuel Temp, Coolant, Intake Air Temp (IAT), Engine Oil, 6HP Gearbox Sump Oil Temp, Power/Torque, Battery Health, Instant Fuel Economy, and KOMBI Odometer.
   - **Service Status (CBS):** Reads real KOMBI (`0x60`) odometer & date/time, battery & thermal health, and resettable BMW service countdown trackers.
-  - **Night Auto-Dim & ACC Standby Protection:** Follows head-unit headlight dimming, cleanly pauses Bluetooth SPP during short ACC stops (`SCREEN_OFF`), and automatically self-heals `gocsdk` / ELM327 in-band.
+  - **Night Auto-Dim & ACC Standby Protection:** Follows head-unit headlight dimming, cleanly pauses Bluetooth SPP during short ACC stops (`SCREEN_OFF`), automatically self-heals `gocsdk` / ELM327 in-band, and adds a 2-tap confirm **`⏻ REBOOT`** head-unit button in **`⚙ CAR`** (rooted units) to clear hard-wedged BT stacks without waiting for deep sleep.
 - **Condensed Temps-Only Floating HUD Overlay & Cross-App Sync:**
   - Float large, driver-distance readable **`22sp` bold** live temps (**`CLT · OIL · IAT · EGS`** with red overheat thresholds and Door Alerts) over ZLink Android Auto / Maps, with larger thumb-friendly **`CAR` setup pills**, optional **Auto-HUD** inside `⚙ CAR`, and two-way `MPH`/`KM/H` + `RHD`/`LHD` unit synchronization with **Bimmer-OS**.
   - Live Now Playing Track ID bar (MediaSession + Bluetooth AVRCP).
@@ -58,7 +58,7 @@ BimmerDash turns aftermarket Snapdragon/KSW BMW Android head units (`1280×480` 
 
 ## Quick Installation
 
-1. Download the latest **`BimmerDash-v2.0.1.apk`** from the [Releases](../../releases) page and install it on your BMW Android head unit (via USB stick, browser, or `adb install`). Future updates can be installed directly inside the app via **`⚙ CAR` → `⬇ UPDATE`**.
+1. Download the latest **`BimmerDash-v2.0.2.apk`** from the [Releases](../../releases) page and install it on your BMW Android head unit (via USB stick, browser, or `adb install`). Future updates can be installed directly inside the app via **`⚙ CAR` → `⬇ UPDATE`**.
 2. Launch **BimmerDash** and tap **`⚙ CAR`** (top-right):
    - Choose your **BMW Chassis** and **Engine / ECU Profile**.
    - Tap **`SCAN`** next to `OBD BT MAC` and pick your Bluetooth OBD adapter (e.g. `vLinker`, `V-LINK`, `OBDII`).

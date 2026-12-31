@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T16:22:26Z",
+  "updatedAt": "2026-12-31T14:46:41Z",
   "apps": {
     "bimmerdash": {
       "packageName": "com.bimmerdash.app",
-      "versionName": "2.0.1",
-      "versionCode": 39,
-      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.1.apk",
-      "sha256": "3788161ee054a3e0d013e814350518ddd6df1441a6baf9336bf14cb17e40990d",
-      "sizeBytes": 225994,
-      "notes": "v2.0.1: Condensed temps-only floating HUD (large 22sp bold CLT, OIL, IAT & auto-showing EGS temps with overheat alerts + door warning) and bigger, more readable CAR setup toggle pills (2-row engine profiles + larger touch targets)."
+      "versionName": "2.0.2",
+      "versionCode": 40,
+      "apkUrl": "https://raw.githubusercontent.com/Bownesy/bimmer-updates-/main/apks/BimmerDash-v2.0.2.apk",
+      "sha256": "4f0747920e5a41292b38624045926e753a8714a145804b6e535c435dfdcf02c4",
+      "sizeBytes": 230090,
+      "notes": "v2.0.2: Added 2-tap confirm HU REBOOT button inside CAR setup (next to RESET BT; flushes active drive CSV log and cleanly reboots rooted head units to clear hard-wedged Bluetooth stacks)."
     },
     "bimmeros": {
       "packageName": "com.bimmeros.launcher",
